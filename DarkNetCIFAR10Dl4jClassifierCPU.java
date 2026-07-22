@@ -42,7 +42,7 @@ public final class DarkNetCIFAR10Dl4jClassifierCPU {
     private static final int DEFAULT_EPOCHS = 15;
 
     private static final long SEED = 123L;
-    private static final double LEARNING_RATE = 1.0e-4;
+    private static final double LEARNING_RATE = 1.0e-5;
     private static final double L2 = 1.0e-5;
 
     private DarkNetCIFAR10Dl4jClassifierCPU() {
