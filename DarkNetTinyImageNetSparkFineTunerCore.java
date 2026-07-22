@@ -67,7 +67,7 @@ public final class DarkNetTinyImageNetSparkFineTunerCore {
     private static final long SEED = 123L;
     private static final double FINE_TUNING_LEARNING_RATE = 1.0e-5;
     private static final double L2 = 1.0e-5;
-    private static final double MINIMUM_IMPROVEMENT = 1.0e-8;
+    private static final double MINIMUM_IMPROVEMENT = 1.0e-5;
 
     private DarkNetTinyImageNetSparkFineTunerCore() {
         // Utility class
